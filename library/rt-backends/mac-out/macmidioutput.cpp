@@ -176,6 +176,10 @@ namespace rt {
 
         bool open(const MIDIConnection& conn)
         {
+            if (conn.first.isEmpty()) {
+                close();
+                return true;
+            }
             m_destination = MIDIGetDestination( conn.second.toInt() );
             m_currentOutput = conn;
             return true;
