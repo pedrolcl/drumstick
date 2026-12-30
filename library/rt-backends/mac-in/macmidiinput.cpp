@@ -174,6 +174,10 @@ namespace rt {
         void open(const MIDIConnection& conn)
         {
             OSStatus result = noErr;
+            if (conn.first.isEmpty()) {
+                close();
+                return;
+            }
             m_diagnostics.clear();
             m_status = false;
             m_source = MIDIGetSource( conn.second.toInt() );
