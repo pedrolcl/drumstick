@@ -8,6 +8,12 @@
   <metadata_license>FSFAP</metadata_license>
   <project_license>GPL-3.0+</project_license>
 
+  <content_rating type="oars-1.1" />
+  <url type="homepage">https://drumstick.sourceforge.io</url>
+  <developer id="net.sourceforge.plcl">
+    <name>Pedro López-Cabanillas</name>
+  </developer>
+
   <description>
     <p>
       Simple MIDI software rhythm box based on percussion patterns and ALSA Sequencer.
@@ -20,6 +26,7 @@
   <launchable type="desktop-id">net.sourceforge.drumstick-drumgrid.desktop</launchable>
   <screenshots>
     <screenshot type="default">
+      <caption>Main window</caption>
       <image>https://drumstick.sourceforge.io/images/drumstick-drumgrid.png</image>
     </screenshot>
   </screenshots>
